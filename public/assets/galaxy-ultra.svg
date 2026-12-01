@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0b1120"/>
+    </linearGradient>
+    <linearGradient id="body2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg2)"/>
+  <rect x="175" y="75" width="225" height="450" rx="18" fill="url(#body2)" stroke="#64748b" stroke-width="3"/>
+  <circle cx="215" cy="120" r="18" fill="#090d16" stroke="#94a3b8" stroke-width="2"/>
+  <circle cx="215" cy="120" r="8" fill="#06b6d4" opacity="0.5"/>
+  <circle cx="215" cy="170" r="18" fill="#090d16" stroke="#94a3b8" stroke-width="2"/>
+  <circle cx="215" cy="220" r="18" fill="#090d16" stroke="#94a3b8" stroke-width="2"/>
+  <circle cx="262" cy="145" r="13" fill="#090d16" stroke="#94a3b8" stroke-width="2"/>
+  <circle cx="262" cy="195" r="7" fill="#fef08a" opacity="0.8"/>
+  <!-- Stylus -->
+  <rect x="425" y="135" width="14" height="330" rx="7" fill="#334155" stroke="#94a3b8" stroke-width="1.5"/>
+  <polygon points="425,465 439,465 432,485" fill="#cbd5e1"/>
+</svg>

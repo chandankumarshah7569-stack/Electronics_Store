@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#050811"/>
+    </linearGradient>
+    <linearGradient id="scr3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#082f49"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#064e3b"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg3)"/>
+  <!-- Screen -->
+  <rect x="115" y="110" width="370" height="230" rx="12" fill="#0f172a" stroke="#334155" stroke-width="4"/>
+  <rect x="129" y="124" width="342" height="202" rx="4" fill="url(#scr3)"/>
+  <path d="M160 280 L250 185 L325 240 L435 155" fill="none" stroke="#22d3ee" stroke-width="4" stroke-linecap="round"/>
+  <!-- Base -->
+  <polygon points="115,344 485,344 530,455 70,455" fill="#1e293b" stroke="#334155" stroke-width="3"/>
+  <!-- Cyan keyboard glow -->
+  <rect x="135" y="362" width="330" height="50" rx="6" fill="#090d16" stroke="#06b6d4" stroke-width="1.5" opacity="0.9"/>
+  <rect x="245" y="420" width="110" height="26" rx="4" fill="#0f172a" stroke="#475569" stroke-width="1.5"/>
+</svg>
